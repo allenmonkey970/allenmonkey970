@@ -6,7 +6,7 @@
 
 ## About
 
-CS student at Colorado Mesa University (B.S. Computer Science, Cybersecurity Minor) pursuing concurrent high school and college coursework. Published cybersecurity researcher — presented at MobiSec 2025. Currently a QA intern at Sky Peak Technologies building automated test suites for Android, web, and TV platforms.
+CS student at Colorado Mesa University (B.S. Computer Science, Cybersecurity Minor). Published cybersecurity researcher — presented at MobiSec 2025. Currently a QA intern at Sky Peak Technologies building automated test suites for Android, web, and TV platforms.
 
 ## Skills
 
